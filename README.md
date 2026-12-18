@@ -1,6 +1,6 @@
 # Hi, I'm Naji
 
-Computer Science student at the University of Haifa (B.Sc., graduating July 2027, then an M.Sc. at Haifa). I build **tools for AI agents** (Claude plugins and MCP servers used by tens of thousands of people) and work on **computer vision, SLAM and multi-agent LLM systems**.
+Computer Science student at the University of Haifa (B.Sc., graduating July 2027, then an M.Sc.). I build **tools for AI agents** (Claude plugins and MCP servers used by tens of thousands of people) and work on **computer vision, SLAM and multi-agent LLM systems**.
 
 ## What I build
 
@@ -29,7 +29,7 @@ Computer Science student at the University of Haifa (B.Sc., graduating July 2027
 
 ## Currently
 
-- Final year of my B.Sc. (graduating July 2027), then an M.Sc. at the University of Haifa.
+- Final year of my B.Sc. (graduating July 2027), then an M.Sc.
 - Open to a part-time student position in the Haifa area.
 
 email: najikayal4@gmail.com
