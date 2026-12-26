@@ -14,7 +14,7 @@ Computer Science student at the University of Haifa (B.Sc., graduating July 2027
 ## University projects
 
 **3D vision & SLAM**
-- [visual-odometry](https://github.com/najikay/visual-odometry) - RGB-D visual odometry with sparse mapping, in Python with OpenCV and NumPy: ORB tracking, EPnP + RANSAC with my own Gauss-Newton refinement, and keyframe triangulation. Trajectory error (ATE) of 0.34 m over an 18.8 m TUM RGB-D sequence, with parameters tuned on that same sequence. It detects loops but does not correct for them yet.
+- [visual-odometry](https://github.com/najikay/visual-odometry) - RGB-D visual odometry with sparse mapping, in Python with OpenCV and NumPy: ORB tracking, EPnP + RANSAC with my own Gauss-Newton refinement, and keyframe triangulation. Trajectory error (ATE) of 0.32 m over the 18.8 m TUM RGB-D sequence it was tuned on, and 0.49 m and 1.28 m on two robot sequences it was not tuned on. It detects loops but does not correct for them yet.
 - [computer-vision-lab](https://github.com/najikay/computer-vision-lab) - three course notebooks: Structure from Motion with COLMAP (camera localization, novel view synthesis), few-shot classification on frozen foundation-model features with a small trained adapter, and a differentiable 2D Gaussian splatting renderer.
 
 **Software engineering**
